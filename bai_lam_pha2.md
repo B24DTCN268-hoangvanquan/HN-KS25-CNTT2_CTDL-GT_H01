@@ -3,9 +3,9 @@
 - **Mã đề:** 09
 - **Họ tên:** Hoàng Văn Quân
 - **Lớp:** HN_KS25_CNTT2
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** 
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link repository:** https://github.com/B24DTCN268-hoangvanquan/HN-KS25-CNTT2_CTDL-GT_H01
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://share.gemini.google/8kYLlunJOqb
 
 ## 4.6. Khách tiêm rời hàng chờ
 
